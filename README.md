@@ -34,11 +34,10 @@
 ### `// 03 — STATS`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jaydie2008&show_icons=true&hide_border=false&bg_color=0C0D10&title_color=4F6BED&text_color=EFECE4&icon_color=4F6BED&border_color=4F6BED&border_radius=0&custom_title=EGO%20%C2%B7%20STATS"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaydie2008&layout=compact&bg_color=0C0D10&title_color=4F6BED&text_color=EFECE4&border_color=4F6BED&border_radius=0&custom_title=LANGUAGES"/>
+  <img src="https://streak-stats.demolab.com?user=jaydie2008&background=0C0D10&border=4F6BED&stroke=5C5F68&ring=4F6BED&fire=4F6BED&currStreakNum=EFECE4&sideNums=EFECE4&currStreakLabel=4F6BED&sideLabels=9A978F&dates=5C5F68&border_radius=0"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jaydie2008&background=0C0D10&border=4F6BED&stroke=5C5F68&ring=4F6BED&fire=4F6BED&currStreakNum=EFECE4&sideNums=EFECE4&currStreakLabel=4F6BED&sideLabels=9A978F&dates=5C5F68&border_radius=0"/>
+  <img width="100%" src="https://raw.githubusercontent.com/jaydie2008/jaydie2008/output/ink-snake.svg" alt="ink snake eating contributions"/>
 </p>
 
 ---
